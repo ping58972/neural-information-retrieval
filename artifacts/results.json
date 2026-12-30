@@ -1,0 +1,1388 @@
+{
+  "summary": {
+    "train_queries": 24,
+    "train_documents": 64,
+    "test_queries": 16,
+    "indexed_test_documents": 320,
+    "first_triplet_loss": 0.2677723467350006,
+    "last_triplet_loss": 0.0,
+    "mean_ndcg_at_10": {
+      "BM25": 0.3125,
+      "Flat IP": 1.0,
+      "IVF nprobe=1": 1.0,
+      "IVF nprobe=4": 1.0,
+      "IVF nprobe=8": 1.0
+    },
+    "flat_neighbor_recall_at_10": {
+      "Flat IP": 1.0,
+      "IVF nprobe=1": 0.9375,
+      "IVF nprobe=4": 1.0,
+      "IVF nprobe=8": 1.0
+    },
+    "median_search_us_per_16_query_batch": {
+      "Flat IP": 29.54199953819625,
+      "IVF nprobe=1": 8.499999239575118,
+      "IVF nprobe=4": 17.333999494439922,
+      "IVF nprobe=8": 25.583000024198554
+    }
+  },
+  "training_loss": [
+    0.2677723467350006,
+    0.2206835299730301,
+    0.13551142811775208,
+    0.10772016644477844,
+    0.03988824412226677,
+    0.0346941314637661,
+    0.05284130573272705,
+    0.012090340256690979,
+    0.021650558337569237,
+    0.010760498233139515,
+    0.015186228789389133,
+    0.04720240831375122,
+    0.021186813712120056,
+    0.0,
+    0.0058750188909471035,
+    0.016447069123387337,
+    0.009002418257296085,
+    0.01658264733850956,
+    0.0,
+    0.0,
+    0.01236149575561285,
+    0.0,
+    0.004034878220409155,
+    0.0,
+    0.0,
+    0.0,
+    0.0035539802629500628,
+    0.0011243633925914764,
+    0.013849479146301746,
+    0.0007718950510025024,
+    0.0,
+    0.006017559673637152,
+    0.0,
+    0.0,
+    0.0013018747558817267,
+    0.003734288038685918,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0017755167791619897,
+    0.0005738685722462833,
+    0.0,
+    0.0,
+    0.0,
+    0.0008280662004835904,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001332974643446505,
+    0.0,
+    0.0017060153186321259,
+    0.0007628698949702084,
+    0.004767583217471838,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0013219527900218964,
+    0.0008594107930548489,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    4.643698412110098e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "per_query": [
+    {
+      "query": "coat to stay dry",
+      "topic": "rain-shell",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "rain-shell/46",
+            "rain-shell/34",
+            "rain-shell/22",
+            "rain-shell/10",
+            "rain-shell/42",
+            "rain-shell/38",
+            "rain-shell/30",
+            "rain-shell/26",
+            "rain-shell/18",
+            "rain-shell/14"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "rain-shell/46",
+            "rain-shell/34",
+            "rain-shell/22",
+            "rain-shell/10",
+            "rain-shell/42",
+            "rain-shell/38",
+            "rain-shell/30",
+            "rain-shell/26",
+            "rain-shell/18",
+            "rain-shell/14"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "rain-shell/46",
+            "rain-shell/34",
+            "rain-shell/22",
+            "rain-shell/10",
+            "rain-shell/42",
+            "rain-shell/38",
+            "rain-shell/30",
+            "rain-shell/26",
+            "rain-shell/18",
+            "rain-shell/14"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "rain-shell/46",
+            "rain-shell/34",
+            "rain-shell/22",
+            "rain-shell/10",
+            "rain-shell/42",
+            "rain-shell/38",
+            "rain-shell/30",
+            "rain-shell/26",
+            "rain-shell/18",
+            "rain-shell/14"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "wet weather rain coat",
+      "topic": "rain-shell",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "rain-shell/40",
+            "rain-shell/36",
+            "rain-shell/28",
+            "rain-shell/24",
+            "rain-shell/16",
+            "rain-shell/12",
+            "rain-shell/44",
+            "rain-shell/32",
+            "rain-shell/20",
+            "rain-shell/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "rain-shell/40",
+            "rain-shell/36",
+            "rain-shell/28",
+            "rain-shell/24",
+            "rain-shell/16",
+            "rain-shell/12",
+            "rain-shell/44",
+            "rain-shell/32",
+            "rain-shell/20",
+            "rain-shell/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "rain-shell/40",
+            "rain-shell/36",
+            "rain-shell/28",
+            "rain-shell/24",
+            "rain-shell/16",
+            "rain-shell/12",
+            "rain-shell/44",
+            "rain-shell/32",
+            "rain-shell/20",
+            "rain-shell/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "rain-shell/40",
+            "rain-shell/36",
+            "rain-shell/28",
+            "rain-shell/24",
+            "rain-shell/16",
+            "rain-shell/12",
+            "rain-shell/44",
+            "rain-shell/32",
+            "rain-shell/20",
+            "rain-shell/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "outside cooker for hot meals",
+      "topic": "camp-stove",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "camp-stove/45",
+            "camp-stove/33",
+            "camp-stove/21",
+            "camp-stove/09",
+            "camp-stove/41",
+            "camp-stove/37",
+            "camp-stove/29",
+            "camp-stove/25",
+            "camp-stove/17",
+            "camp-stove/13"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "camp-stove/45",
+            "camp-stove/33",
+            "camp-stove/21",
+            "camp-stove/09",
+            "camp-stove/41",
+            "camp-stove/37",
+            "camp-stove/29",
+            "camp-stove/25",
+            "camp-stove/17",
+            "camp-stove/13"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "camp-stove/45",
+            "camp-stove/33",
+            "camp-stove/21",
+            "camp-stove/09",
+            "camp-stove/41",
+            "camp-stove/37",
+            "camp-stove/29",
+            "camp-stove/25",
+            "camp-stove/17",
+            "camp-stove/13"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "camp-stove/45",
+            "camp-stove/33",
+            "camp-stove/21",
+            "camp-stove/09",
+            "camp-stove/41",
+            "camp-stove/37",
+            "camp-stove/29",
+            "camp-stove/25",
+            "camp-stove/17",
+            "camp-stove/13"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "prepare food with portable burner",
+      "topic": "camp-stove",
+      "methods": {
+        "BM25": {
+          "ranking": [
+            "camp-stove/08",
+            "camp-stove/09",
+            "camp-stove/10",
+            "camp-stove/11",
+            "camp-stove/12",
+            "camp-stove/13",
+            "camp-stove/14",
+            "camp-stove/15",
+            "camp-stove/16",
+            "camp-stove/17"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 0.2
+        },
+        "Flat IP": {
+          "ranking": [
+            "camp-stove/43",
+            "camp-stove/39",
+            "camp-stove/31",
+            "camp-stove/27",
+            "camp-stove/19",
+            "camp-stove/15",
+            "camp-stove/47",
+            "camp-stove/35",
+            "camp-stove/23",
+            "camp-stove/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "camp-stove/43",
+            "camp-stove/39",
+            "camp-stove/31",
+            "camp-stove/27",
+            "camp-stove/19",
+            "camp-stove/15",
+            "camp-stove/47",
+            "camp-stove/35",
+            "camp-stove/23",
+            "camp-stove/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "camp-stove/43",
+            "camp-stove/39",
+            "camp-stove/31",
+            "camp-stove/27",
+            "camp-stove/19",
+            "camp-stove/15",
+            "camp-stove/47",
+            "camp-stove/35",
+            "camp-stove/23",
+            "camp-stove/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "camp-stove/43",
+            "camp-stove/39",
+            "camp-stove/31",
+            "camp-stove/27",
+            "camp-stove/19",
+            "camp-stove/15",
+            "camp-stove/47",
+            "camp-stove/35",
+            "camp-stove/23",
+            "camp-stove/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "cycling light for dark rides",
+      "topic": "bike-lamp",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "bike-lamp/39",
+            "bike-lamp/31",
+            "bike-lamp/19",
+            "bike-lamp/11",
+            "bike-lamp/47",
+            "bike-lamp/43",
+            "bike-lamp/35",
+            "bike-lamp/27",
+            "bike-lamp/23",
+            "bike-lamp/15"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "bike-lamp/39",
+            "bike-lamp/31",
+            "bike-lamp/19",
+            "bike-lamp/11",
+            "bike-lamp/47",
+            "bike-lamp/43",
+            "bike-lamp/35",
+            "bike-lamp/27",
+            "bike-lamp/23",
+            "bike-lamp/15"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "bike-lamp/39",
+            "bike-lamp/31",
+            "bike-lamp/19",
+            "bike-lamp/11",
+            "bike-lamp/47",
+            "bike-lamp/43",
+            "bike-lamp/35",
+            "bike-lamp/27",
+            "bike-lamp/23",
+            "bike-lamp/15"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "bike-lamp/39",
+            "bike-lamp/31",
+            "bike-lamp/19",
+            "bike-lamp/11",
+            "bike-lamp/47",
+            "bike-lamp/43",
+            "bike-lamp/35",
+            "bike-lamp/27",
+            "bike-lamp/23",
+            "bike-lamp/15"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "night bike illumination",
+      "topic": "bike-lamp",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "bike-lamp/40",
+            "bike-lamp/20",
+            "bike-lamp/44",
+            "bike-lamp/28",
+            "bike-lamp/24",
+            "bike-lamp/08",
+            "bike-lamp/36",
+            "bike-lamp/32",
+            "bike-lamp/16",
+            "bike-lamp/12"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "bike-lamp/40",
+            "bike-lamp/20",
+            "bike-lamp/44",
+            "bike-lamp/28",
+            "bike-lamp/24",
+            "bike-lamp/08",
+            "bike-lamp/36",
+            "bike-lamp/32",
+            "bike-lamp/16",
+            "bike-lamp/12"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "bike-lamp/40",
+            "bike-lamp/20",
+            "bike-lamp/44",
+            "bike-lamp/28",
+            "bike-lamp/24",
+            "bike-lamp/08",
+            "bike-lamp/36",
+            "bike-lamp/32",
+            "bike-lamp/16",
+            "bike-lamp/12"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "bike-lamp/40",
+            "bike-lamp/20",
+            "bike-lamp/44",
+            "bike-lamp/28",
+            "bike-lamp/24",
+            "bike-lamp/08",
+            "bike-lamp/36",
+            "bike-lamp/32",
+            "bike-lamp/16",
+            "bike-lamp/12"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "warm cushion under bedroll",
+      "topic": "sleep-pad",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "sleep-pad/44",
+            "sleep-pad/40",
+            "sleep-pad/36",
+            "sleep-pad/32",
+            "sleep-pad/28",
+            "sleep-pad/24",
+            "sleep-pad/20",
+            "sleep-pad/16",
+            "sleep-pad/12",
+            "sleep-pad/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "sleep-pad/44",
+            "sleep-pad/40",
+            "sleep-pad/36",
+            "sleep-pad/32",
+            "sleep-pad/28",
+            "sleep-pad/24",
+            "sleep-pad/20",
+            "sleep-pad/16",
+            "sleep-pad/12",
+            "sleep-pad/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "sleep-pad/44",
+            "sleep-pad/40",
+            "sleep-pad/36",
+            "sleep-pad/32",
+            "sleep-pad/28",
+            "sleep-pad/24",
+            "sleep-pad/20",
+            "sleep-pad/16",
+            "sleep-pad/12",
+            "sleep-pad/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "sleep-pad/44",
+            "sleep-pad/40",
+            "sleep-pad/36",
+            "sleep-pad/32",
+            "sleep-pad/28",
+            "sleep-pad/24",
+            "sleep-pad/20",
+            "sleep-pad/16",
+            "sleep-pad/12",
+            "sleep-pad/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "padding for ground sleeping",
+      "topic": "sleep-pad",
+      "methods": {
+        "BM25": {
+          "ranking": [
+            "sleep-pad/08",
+            "sleep-pad/09",
+            "sleep-pad/10",
+            "sleep-pad/11",
+            "sleep-pad/12",
+            "sleep-pad/13",
+            "sleep-pad/14",
+            "sleep-pad/15",
+            "sleep-pad/16",
+            "sleep-pad/17"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 0.3
+        },
+        "Flat IP": {
+          "ranking": [
+            "sleep-pad/44",
+            "sleep-pad/32",
+            "sleep-pad/20",
+            "sleep-pad/08",
+            "sleep-pad/40",
+            "sleep-pad/36",
+            "sleep-pad/28",
+            "sleep-pad/24",
+            "sleep-pad/16",
+            "sleep-pad/12"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "sleep-pad/44",
+            "sleep-pad/32",
+            "sleep-pad/20",
+            "sleep-pad/08",
+            "sleep-pad/40",
+            "sleep-pad/36",
+            "sleep-pad/28",
+            "sleep-pad/24",
+            "sleep-pad/16",
+            "sleep-pad/12"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "sleep-pad/44",
+            "sleep-pad/32",
+            "sleep-pad/20",
+            "sleep-pad/08",
+            "sleep-pad/40",
+            "sleep-pad/36",
+            "sleep-pad/28",
+            "sleep-pad/24",
+            "sleep-pad/16",
+            "sleep-pad/12"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "sleep-pad/44",
+            "sleep-pad/32",
+            "sleep-pad/20",
+            "sleep-pad/08",
+            "sleep-pad/40",
+            "sleep-pad/36",
+            "sleep-pad/28",
+            "sleep-pad/24",
+            "sleep-pad/16",
+            "sleep-pad/12"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "drinkable stream water",
+      "topic": "water-filter",
+      "methods": {
+        "BM25": {
+          "ranking": [
+            "water-filter/08",
+            "water-filter/09",
+            "water-filter/10",
+            "water-filter/11",
+            "water-filter/12",
+            "water-filter/13",
+            "water-filter/14",
+            "water-filter/15",
+            "water-filter/16",
+            "water-filter/17"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 0.2
+        },
+        "Flat IP": {
+          "ranking": [
+            "water-filter/46",
+            "water-filter/42",
+            "water-filter/38",
+            "water-filter/34",
+            "water-filter/30",
+            "water-filter/26",
+            "water-filter/22",
+            "water-filter/18",
+            "water-filter/14",
+            "water-filter/10"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "water-filter/46",
+            "water-filter/42",
+            "water-filter/38",
+            "water-filter/34",
+            "water-filter/30",
+            "water-filter/26",
+            "water-filter/22",
+            "water-filter/18",
+            "water-filter/14",
+            "water-filter/10"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "water-filter/46",
+            "water-filter/42",
+            "water-filter/38",
+            "water-filter/34",
+            "water-filter/30",
+            "water-filter/26",
+            "water-filter/22",
+            "water-filter/18",
+            "water-filter/14",
+            "water-filter/10"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "water-filter/46",
+            "water-filter/42",
+            "water-filter/38",
+            "water-filter/34",
+            "water-filter/30",
+            "water-filter/26",
+            "water-filter/22",
+            "water-filter/18",
+            "water-filter/14",
+            "water-filter/10"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "remove sediment for clean drinking water",
+      "topic": "water-filter",
+      "methods": {
+        "BM25": {
+          "ranking": [
+            "water-filter/08",
+            "water-filter/09",
+            "water-filter/10",
+            "water-filter/11",
+            "water-filter/12",
+            "water-filter/13",
+            "water-filter/14",
+            "water-filter/15",
+            "water-filter/16",
+            "water-filter/17"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 0.3
+        },
+        "Flat IP": {
+          "ranking": [
+            "water-filter/44",
+            "water-filter/40",
+            "water-filter/36",
+            "water-filter/32",
+            "water-filter/28",
+            "water-filter/24",
+            "water-filter/20",
+            "water-filter/16",
+            "water-filter/12",
+            "water-filter/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "water-filter/44",
+            "water-filter/40",
+            "water-filter/36",
+            "water-filter/32",
+            "water-filter/28",
+            "water-filter/24",
+            "water-filter/20",
+            "water-filter/16",
+            "water-filter/12",
+            "water-filter/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "water-filter/44",
+            "water-filter/40",
+            "water-filter/36",
+            "water-filter/32",
+            "water-filter/28",
+            "water-filter/24",
+            "water-filter/20",
+            "water-filter/16",
+            "water-filter/12",
+            "water-filter/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "water-filter/44",
+            "water-filter/40",
+            "water-filter/36",
+            "water-filter/32",
+            "water-filter/28",
+            "water-filter/24",
+            "water-filter/20",
+            "water-filter/16",
+            "water-filter/12",
+            "water-filter/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "grip for indoor holds",
+      "topic": "climbing-shoe",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "climbing-shoe/47",
+            "climbing-shoe/43",
+            "climbing-shoe/39",
+            "climbing-shoe/35",
+            "climbing-shoe/31",
+            "climbing-shoe/27",
+            "climbing-shoe/23",
+            "climbing-shoe/19",
+            "climbing-shoe/15",
+            "climbing-shoe/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "climbing-shoe/47",
+            "climbing-shoe/43",
+            "climbing-shoe/39",
+            "climbing-shoe/35",
+            "climbing-shoe/31",
+            "climbing-shoe/27",
+            "climbing-shoe/23",
+            "climbing-shoe/19",
+            "climbing-shoe/15",
+            "climbing-shoe/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "climbing-shoe/47",
+            "climbing-shoe/43",
+            "climbing-shoe/39",
+            "climbing-shoe/35",
+            "climbing-shoe/31",
+            "climbing-shoe/27",
+            "climbing-shoe/23",
+            "climbing-shoe/19",
+            "climbing-shoe/15",
+            "climbing-shoe/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "climbing-shoe/47",
+            "climbing-shoe/43",
+            "climbing-shoe/39",
+            "climbing-shoe/35",
+            "climbing-shoe/31",
+            "climbing-shoe/27",
+            "climbing-shoe/23",
+            "climbing-shoe/19",
+            "climbing-shoe/15",
+            "climbing-shoe/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "footwear for steep bouldering",
+      "topic": "climbing-shoe",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "climbing-shoe/45",
+            "climbing-shoe/37",
+            "climbing-shoe/17",
+            "climbing-shoe/09",
+            "climbing-shoe/25",
+            "climbing-shoe/33",
+            "climbing-shoe/29",
+            "climbing-shoe/41",
+            "climbing-shoe/21",
+            "climbing-shoe/13"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "climbing-shoe/45",
+            "climbing-shoe/37",
+            "climbing-shoe/17",
+            "climbing-shoe/09",
+            "climbing-shoe/25",
+            "climbing-shoe/33",
+            "climbing-shoe/29",
+            "climbing-shoe/41",
+            "climbing-shoe/21",
+            "climbing-shoe/13"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "climbing-shoe/45",
+            "climbing-shoe/37",
+            "climbing-shoe/17",
+            "climbing-shoe/09",
+            "climbing-shoe/25",
+            "climbing-shoe/33",
+            "climbing-shoe/29",
+            "climbing-shoe/41",
+            "climbing-shoe/21",
+            "climbing-shoe/13"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "climbing-shoe/45",
+            "climbing-shoe/37",
+            "climbing-shoe/17",
+            "climbing-shoe/09",
+            "climbing-shoe/25",
+            "climbing-shoe/33",
+            "climbing-shoe/29",
+            "climbing-shoe/41",
+            "climbing-shoe/21",
+            "climbing-shoe/13"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "slush barrier over boots",
+      "topic": "snow-gaiter",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "snow-gaiter/40",
+            "snow-gaiter/12",
+            "snow-gaiter/44",
+            "snow-gaiter/36",
+            "snow-gaiter/32",
+            "snow-gaiter/28",
+            "snow-gaiter/24",
+            "snow-gaiter/20",
+            "snow-gaiter/16",
+            "snow-gaiter/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "snow-gaiter/40",
+            "snow-gaiter/12",
+            "snow-gaiter/44",
+            "snow-gaiter/36",
+            "snow-gaiter/32",
+            "snow-gaiter/28",
+            "snow-gaiter/24",
+            "snow-gaiter/20",
+            "snow-gaiter/16",
+            "snow-gaiter/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "snow-gaiter/40",
+            "snow-gaiter/12",
+            "snow-gaiter/44",
+            "snow-gaiter/36",
+            "snow-gaiter/32",
+            "snow-gaiter/28",
+            "snow-gaiter/24",
+            "snow-gaiter/20",
+            "snow-gaiter/16",
+            "snow-gaiter/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "snow-gaiter/40",
+            "snow-gaiter/12",
+            "snow-gaiter/44",
+            "snow-gaiter/36",
+            "snow-gaiter/32",
+            "snow-gaiter/28",
+            "snow-gaiter/24",
+            "snow-gaiter/20",
+            "snow-gaiter/16",
+            "snow-gaiter/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "lower leg cover for footwear",
+      "topic": "snow-gaiter",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "snow-gaiter/44",
+            "snow-gaiter/40",
+            "snow-gaiter/16",
+            "snow-gaiter/12",
+            "snow-gaiter/36",
+            "snow-gaiter/28",
+            "snow-gaiter/20",
+            "snow-gaiter/08",
+            "snow-gaiter/32",
+            "snow-gaiter/24"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "snow-gaiter/44",
+            "snow-gaiter/40",
+            "snow-gaiter/16",
+            "snow-gaiter/12",
+            "snow-gaiter/36",
+            "snow-gaiter/28",
+            "snow-gaiter/20",
+            "snow-gaiter/08",
+            "snow-gaiter/32",
+            "snow-gaiter/24"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "snow-gaiter/44",
+            "snow-gaiter/40",
+            "snow-gaiter/16",
+            "snow-gaiter/12",
+            "snow-gaiter/36",
+            "snow-gaiter/28",
+            "snow-gaiter/20",
+            "snow-gaiter/08",
+            "snow-gaiter/32",
+            "snow-gaiter/24"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "snow-gaiter/44",
+            "snow-gaiter/40",
+            "snow-gaiter/16",
+            "snow-gaiter/12",
+            "snow-gaiter/36",
+            "snow-gaiter/28",
+            "snow-gaiter/20",
+            "snow-gaiter/08",
+            "snow-gaiter/32",
+            "snow-gaiter/24"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "watch far away wildlife",
+      "topic": "field-binoculars",
+      "methods": {
+        "BM25": {
+          "ranking": [],
+          "ndcg_at_10": 0.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "Flat IP": {
+          "ranking": [
+            "field-binoculars/47",
+            "field-binoculars/43",
+            "field-binoculars/39",
+            "field-binoculars/35",
+            "field-binoculars/31",
+            "field-binoculars/27",
+            "field-binoculars/23",
+            "field-binoculars/19",
+            "field-binoculars/15",
+            "field-binoculars/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "field-binoculars/36",
+            "field-binoculars/24",
+            "field-binoculars/12",
+            "field-binoculars/44",
+            "field-binoculars/40",
+            "field-binoculars/32",
+            "field-binoculars/28",
+            "field-binoculars/20",
+            "field-binoculars/16",
+            "field-binoculars/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 0.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "field-binoculars/47",
+            "field-binoculars/43",
+            "field-binoculars/39",
+            "field-binoculars/35",
+            "field-binoculars/31",
+            "field-binoculars/27",
+            "field-binoculars/23",
+            "field-binoculars/19",
+            "field-binoculars/15",
+            "field-binoculars/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "field-binoculars/47",
+            "field-binoculars/43",
+            "field-binoculars/39",
+            "field-binoculars/35",
+            "field-binoculars/31",
+            "field-binoculars/27",
+            "field-binoculars/23",
+            "field-binoculars/19",
+            "field-binoculars/15",
+            "field-binoculars/11"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    },
+    {
+      "query": "see distant birds",
+      "topic": "field-binoculars",
+      "methods": {
+        "BM25": {
+          "ranking": [
+            "field-binoculars/08",
+            "field-binoculars/09",
+            "field-binoculars/10",
+            "field-binoculars/11",
+            "field-binoculars/12",
+            "field-binoculars/13",
+            "field-binoculars/14",
+            "field-binoculars/15",
+            "field-binoculars/16",
+            "field-binoculars/17"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 0.3
+        },
+        "Flat IP": {
+          "ranking": [
+            "field-binoculars/44",
+            "field-binoculars/40",
+            "field-binoculars/36",
+            "field-binoculars/32",
+            "field-binoculars/28",
+            "field-binoculars/24",
+            "field-binoculars/20",
+            "field-binoculars/16",
+            "field-binoculars/12",
+            "field-binoculars/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=1": {
+          "ranking": [
+            "field-binoculars/44",
+            "field-binoculars/40",
+            "field-binoculars/36",
+            "field-binoculars/32",
+            "field-binoculars/28",
+            "field-binoculars/24",
+            "field-binoculars/20",
+            "field-binoculars/16",
+            "field-binoculars/12",
+            "field-binoculars/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=4": {
+          "ranking": [
+            "field-binoculars/44",
+            "field-binoculars/40",
+            "field-binoculars/36",
+            "field-binoculars/32",
+            "field-binoculars/28",
+            "field-binoculars/24",
+            "field-binoculars/20",
+            "field-binoculars/16",
+            "field-binoculars/12",
+            "field-binoculars/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        },
+        "IVF nprobe=8": {
+          "ranking": [
+            "field-binoculars/44",
+            "field-binoculars/40",
+            "field-binoculars/36",
+            "field-binoculars/32",
+            "field-binoculars/28",
+            "field-binoculars/24",
+            "field-binoculars/20",
+            "field-binoculars/16",
+            "field-binoculars/12",
+            "field-binoculars/08"
+          ],
+          "ndcg_at_10": 1.0,
+          "exact_neighbor_overlap_at_10": 1.0
+        }
+      }
+    }
+  ]
+}
